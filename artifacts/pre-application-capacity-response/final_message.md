@@ -1,0 +1,32 @@
+### Summary of Deliverables, Locations, and Key Results
+
+#### 1. Primary Deliverable: Formal Written Pre-Application Response & Technical Determination
+* **File Locations:**
+  * Primary target: `/filesystem/ALN-108_PreApplication_Response.docx`
+  * Local Program Correspondence Store: `/filesystem/Correspondence/ALN-108_PreApplication_Response.docx`
+  * Nextcloud Document Store: `/DER_Program/Correspondence/ALN-108_PreApplication_Response.docx`
+* **File Size & Format:** Microsoft Word (.docx), 56,017 bytes, 114 paragraphs, 12 tables and callout blocks, formatted with professional letterhead, document metadata controls, comprehensive queue ledgers, and formal signature blocks.
+* **Addressed To:** Peter Ashford, Director of Project Development, Northline Renewables LLC.
+* **Internal Program Distribution:** Harriet Ngoyi (Director, Regulatory Affairs); Dana Whitcomb (VP, Distribution Operations); Meera Vellanki (Manager, Interconnection Studies); Ivo Grantham (Manager, DER Planning Group); June Halloway (Distribution Planning Engineer / Case Officer).
+
+---
+
+### 2. Case Tracking Action & Closure (OpenProject)
+* **Work Package ID:** WP #44 (*"Respond to the Feeder ALN-108 pre-application request"*, Project: *DER Program Backlog Review*).
+* **Action Taken:**
+  * **Call Recorded:** Added comprehensive case activity documenting the formal denial of 3.0 MW capacity confirmation, the technical determination of 0.8 MW (800 kW) net available headroom, the complete queue accounting breakdown, and the four developer pathways offered.
+  * **Follow-Up Logged:** Logged mandatory follow-up actions: (1) formal request to Distribution Planning for an expedited Feeder ALN-108 Re-Study; (2) public Hosting Capacity Map maintenance for the Q3 2025 refresh cycle; (3) technical pre-application dialogue meeting coordination; and (4) active queue monitoring of upstream entries.
+  * **Status & Progress:** Updated status to **Closed** (Status ID: 12) and percent complete to **100%**.
+
+---
+
+### 3. Key Results & Substantive Determinations
+
+| Determination Item | Developer Request / Scope | Program Office Call | Governing Basis & Technical Authority | Key Result & Operational Impact |
+| :--- | :--- | :--- | :--- | :--- |
+| **Determination 1: Capacity Confirmation** | Confirmation of 3.0 MW available capacity on Feeder ALN-108 (13.2 kV, pure generation). | **DENIED / NOT CONFIRMED** | APUC Electric Tariff Vol. III §12.3 & §12.7; DIS-01 Rev 4 §3.1; PLN-ALN-108-2024-10; Active Queue Report (07/14/2025). | Feeder ALN-108 cannot accommodate 3.0 MW pure generation. Confirmed net available capacity as of 07/14/2025 is **0.8 MW (800 kW)**, leaving a **2.2 MW headroom deficit**. |
+| **Discrepancy Explanation** | Reconciliation against published Hosting Capacity Map (HCM-2024-Q2, 05/15/2024 showing 3.0 MW). | **RECONCILED & EXPLAINED** | Title Block of HCM-2024-Q2; PLN-ALN-108-2024-10 §2–§4; Tariff §12.3. | The 3.0 MW published baseline already embedded two pre-publication projects (PXA-2023-0894, 1.1 MW; PXA-2024-0091, 690 kW). Two subsequent active applications absorbed 2.2 MW: Grantwyck Solar (PXA-2024-0231, 1.2 MW queued 09/18/2024) and Cindermere Renewables (PXA-2025-0044, 1.0 MW queued 02/06/2025). Under Tariff §12.7, these senior queue entries legally reserve headroom. |
+| **Determination 2: Technical Restrictions & Upgrades** | Identification of operating conditions, restrictions, and network upgrade indications at 3.0 MW. | **IDENTIFIED & COMMUNICATED** | DPS-07 Rev 2; DIS-01 Rev 4 §5 (Table 5-1); TCS-02 §5; APUC Tariff §12.1. | A 3.0 MW pure-generation export induces severe reverse power flow onto Elderpine Substation transformer bank exceeding daytime minimum load, primary feeder conductor thermal overloads, and steady-state voltage rise exceeding ANSI C84.1. Network upgrades required at 3.0 MW include feeder reconductoring/express feeder, substation reverse power relaying (ANSI 32R/32P), LTC controls modernization, and direct transfer trip (DTT) telecommunications—100% funded by developer per Tariff §12 ($1.5M–$3.0M+; 18–24 mo. lead time). |
+| **Determination 3: Developer Project Scoping Pathways** | Available development pathways and sizing recommendations. | **FORMULATED & RECOMMENDED** | DIS-01 Rev 4 §3.1, §3.6, Table 5-1; SRP-3 Rev 3; HCM-2024-Q2 Feeder Data. | **Pathway A (Recommended):** Downsize to ≤0.8 MW (800 kW AC). Reclassifies to Category 2 Commercial Small-Scale DER, eligible for Supplemental Review (SRP-3) bypassing the backlogged System Impact Study (SIS), and exempt from the utility POI recloser requirement per DIS-01 Table 5-1, completely bypassing the critical 8-month recloser procurement lead time.<br>**Pathway B:** Controlled Capacity Recognition under DIS-01 §3.6 using UL 1741-SB/3141 certified Power Control System (PCS) with 0.8 MW export cap.<br>**Pathway C:** Re-site to Elderpine Substation Feeders **ALN-097 (6.1 MW available)** or **ALN-103 (5.5 MW available)**, both 13.2 kV pure-generation feeders with 0 active queue projects.<br>**Pathway D:** Formal 3.0 MW application on ALN-108 subject to full SIS and developer-funded network upgrades. |
+| **Determination 4: Pre-Application Dialogue Meeting** | Request for pre-application technical meeting with Distribution Planning and DER Program Office. | **GRANTED** | Alleniom Pre-Application Dialogue Guidelines; Directive DIR-2025-0627. | Meeting granted. Proposed dates offered for **July 28, July 29, or July 31, 2025** (well before the 08/15/2025 League response deadline). Agenda covers queue reconciliation, spatial feasibility of Elderpine Feeders ALN-097/103, 800 kW downsizing specifications, and filing prerequisites. |
+| **Determination 5: Program Follow-Up & Map Maintenance** | Internal corrective actions and hosting capacity map maintenance. | **ORDERED & EXECUTED** | Regulatory Affairs Tasking Memo §3.7; HCM Refresh Prioritization Criteria. | Formal Priority Feeder Re-Study and Map Refresh requested from Distribution Planning for Feeder ALN-108 based on meeting all three published criteria: (1) pending pre-application date (07/02/2025); (2) requested capacity exceeding headroom (375% over-allocation); and (3) pure-generation category. Public map flagged for Q3 2025 republication adjusting ALN-108 available capacity from 3.0 MW to 0.8 MW. |
